@@ -6,7 +6,7 @@ Plain Node, no framework: `node:http` for the server, `undici` for upstream requ
 
 ## Running
 
-Needs Node.js 26.13.0 (pinned in `.node-version`).
+Needs Node.js 26.15.1 (pinned in `.node-version`).
 
 ```sh
 npm install
